@@ -1,0 +1,6 @@
+{
+  "name": "SkySign Translator",
+  "description": "Real-time sign language and speech translator with dynamic sky-themed emotional UI.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
